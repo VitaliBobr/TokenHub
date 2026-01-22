@@ -17,7 +17,7 @@ jobs:
     steps:
     - uses: actions/checkout@v4
     - name: Move
-      run: cd ../tokenhub
+      run: pwd && ls -la
     - name: Build
       run: cargo build --verbose
     - name: Run tests
