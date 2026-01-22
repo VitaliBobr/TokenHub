@@ -16,9 +16,7 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
-    - name: Move
-      run: cd tokenhub
     - name: Build
-      run: cargo build --verbose
+      run: tokenhub/cargo build --verbose
     - name: Run tests
-      run: cargo test --verbose
+      run: tokenhub/cargo test --verbose
